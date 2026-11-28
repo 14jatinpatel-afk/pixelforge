@@ -1,0 +1,2 @@
+document.getElementById('year').textContent=new Date().getFullYear();
+const f=document.getElementById('enquiry');if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const q=`Hello PixelForge, I am enquiring about the coaching institute demo. Name: ${d.get('name')}. Phone: ${d.get('phone')}. Interest: ${d.get('interest')}.`;window.open('https://wa.me/918087857108?text='+encodeURIComponent(q),'_blank','noopener');});
